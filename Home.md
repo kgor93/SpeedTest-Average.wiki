@@ -1,9 +1,8 @@
 Welcome to the SpeedTest-Average wiki!
 
-``#clear old results`
 `rm -rf results.txt`
 
-`while true;`
+`while true;
     do
         echo "Running speedtest now. Please wait..."
         ./speedtest | sed -e 's|,||g' >> results.txt
